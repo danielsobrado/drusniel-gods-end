@@ -1,6 +1,6 @@
 # Drusniel: Gods' End Demo
 
-A third-person exploration demo running in the browser on Three.js `WebGPURenderer`, with TSL node materials and a WebGL 2 fallback. The setting and lore are based on [drusniel.com](http://drusniel.com/).
+A third-person exploration demo running in the browser on Three.js `WebGPURenderer`, with TSL node materials and a WebGL 2 fallback. The setting and lore are based on [drusniel.com](https://www.drusniel.com/).
 
 Open meadows of wind-driven grass, with thousands of individually animated blades around the player.
 
@@ -111,6 +111,20 @@ Mobile uses on-screen movement and look controls. The scene menu has teleports t
 - Snow textures from [ambientCG](https://ambientcg.com) (CC0).
 - Sound effects are CC0 / public-domain recordings; sources and licences are listed in `public/Assets/Audio/CATALOG.md`.
 - The Inter typeface is used under the SIL Open Font License (`public/Assets/fonts/Inter-LICENSE.txt`).
+
+## Other Drusniel projects
+
+| Project | What it is | Links |
+|---|---|---|
+| Lore | The world of Drusniel: its story, realms and peoples | [Site](https://www.drusniel.com/) · [Code](https://github.com/danielsobrado/drusniel) |
+| Gods' End | A third-person exploration demo in the browser, set in that world *(this project)* | [Play](https://gods-end.com/) · [Code](https://github.com/danielsobrado/drusniel-gods-end) |
+| World Builder | Three.js WebGPU RPG world builder, editor and simulation on Azgaar maps | [Code](https://github.com/danielsobrado/drusniel-world-builder) |
+| Stones | Boulders, cliffs, spires and carved rocks | [Lab](https://danielsobrado.github.io/drusniel-procedural-stones/) · [Code](https://github.com/danielsobrado/drusniel-procedural-stones) |
+| Houses | Medieval houses, towers, gates, walls and street props | [Lab](https://danielsobrado.github.io/drusniel-procedural-houses/) · [Code](https://github.com/danielsobrado/drusniel-procedural-houses) |
+| Textures | Layered procedural materials, with PBR export | [Lab](https://danielsobrado.github.io/drusniel-procedural-textures/) · [Code](https://github.com/danielsobrado/drusniel-procedural-textures) |
+| Valleys | Grass, trees, undergrowth and whole planted valleys | [Lab](https://danielsobrado.github.io/drusniel-procedural-valleys/) · [Code](https://github.com/danielsobrado/drusniel-procedural-valleys) |
+| NPCs | Medieval townsfolk of six races, plus animals and monsters | [Code](https://github.com/danielsobrado/drusniel-npcs) |
+| Population Simulator | Deterministic town simulation of people, trade, rumours and plots | [Lab](https://danielsobrado.github.io/drusniel-population-simulator/) · [Code](https://github.com/danielsobrado/drusniel-population-simulator) |
 
 ## License
 
